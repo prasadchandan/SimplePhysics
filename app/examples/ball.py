@@ -1,5 +1,5 @@
 points = [
-  (400, 20, False),
+    (400, 20, False),
 ]
 
 lines = []
